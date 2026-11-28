@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HOS</title>
+<meta name="description" content="HOS, günlük kullanım için tasarlanan bir mobil işletim sistemi. Highly tarafından geliştirilmektedir.">
+<meta name="theme-color" content="#0a0b0e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236366f1'/%3E%3Cstop offset='1' stop-color='%234f46e5'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='400' height='400' rx='112' fill='url(%23g)'/%3E%3Cpath fill='white' stroke='white' stroke-width='4' stroke-linejoin='round' d='M100 143h45v39h110v-39h45v113h-45v-40H145v40h-45z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#0a0b0e;
+  --ice:#eef2f6;
+  --slate:#8b94a5;
+  --slate-d:#5b6475;
+  --line:rgba(139,148,165,.2);
+  --head:"Syne",system-ui,sans-serif;
+  --font:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{background:var(--night)}
+body{
+  margin:0;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  background:var(--night);
+  color:var(--slate);
+  font-family:var(--font);
+  font-size:clamp(17px,2vw,20px);
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+  padding-top:env(safe-area-inset-top,0px);
+}
+h1,p{margin:0}
+.logo{display:block;width:28px;height:28px}
+
+.top{padding:28px clamp(22px,6vw,72px) 0}
+.top a{display:inline-block;line-height:0}
+
+.flow{
+  flex:1;
+  width:100%;
+  max-width:760px;
+  padding:clamp(88px,18vh,200px) clamp(22px,6vw,72px) clamp(96px,16vh,180px);
+  margin-left:clamp(0px,calc((100vw - 1100px) / 2),400px);
+}
+h1{
+  font-family:var(--head);
+  font-weight:800;
+  font-size:clamp(64px,15vw,168px);
+  line-height:.92;
+  letter-spacing:-.045em;
+  color:var(--ice);
+}
+.lead{
+  margin-top:clamp(28px,4vw,48px);
+  font-family:var(--head);
+  font-weight:800;
+  font-size:clamp(26px,4.4vw,44px);
+  line-height:1.12;
+  letter-spacing:-.025em;
+  color:var(--ice);
+  max-width:20ch;
+}
+.flow p + p{margin-top:1.4em}
+.body{margin-top:clamp(48px,8vw,96px)}
+.body p{max-width:34em}
+.body em{font-style:normal;color:var(--ice)}
+.pull{
+  margin-top:clamp(56px,9vw,112px);
+  font-family:var(--head);
+  font-weight:800;
+  font-size:clamp(30px,6vw,64px);
+  line-height:1.05;
+  letter-spacing:-.03em;
+  color:var(--ice);
+}
+.pull span{color:var(--slate-d)}
+.end{margin-top:clamp(56px,9vw,112px);max-width:34em}
+.fine{font-size:13px;line-height:1.55;color:var(--slate-d)}
+
+.foot{
+  border-top:1px solid var(--line);
+  padding:26px clamp(22px,6vw,72px) calc(26px + env(safe-area-inset-bottom,0px));
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:14px;
+  font-size:13px;
+  color:var(--slate-d);
+}
+.foot-l{display:flex;align-items:center;gap:12px;color:var(--slate)}
+.foot-l .logo{width:22px;height:22px}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#4f46e5"/></linearGradient>
+    <symbol id="logo" viewBox="0 0 400 400"><rect width="400" height="400" rx="112" fill="url(#lg)"/><path fill="#fff" stroke="#fff" stroke-width="4" stroke-linejoin="round" d="M100 143h45v39h110v-39h45v113h-45v-40H145v40h-45z"/></symbol>
+  </defs>
+</svg>
+
+<div class="top">
+  <a href="#" aria-label="Highly"><svg class="logo" aria-hidden="true"><use href="#logo"/></svg></a>
+</div>
+
+<main class="flow">
+  <h1>HOS</h1>
+  <p class="lead">Telefon, kullanması kolay olmalı.</p>
+
+  <div class="body">
+    <p>HOS, günlük kullanım için tasarlanan bir mobil işletim sistemi. Karmaşık ayarlar ve kalabalık ekranlar yerine, ne yapacağını ilk bakışta anlayabildiğin bir düzeni hedefliyor.</p>
+    <p>Aramak, yazmak, fotoğraf çekmek, haritayı açmak. Sık yaptığın şeyler elinin altında olmalı. Yapmadıkların ise yolunda.</p>
+  </div>
+
+  <p class="pull">Her şey olması gereken yerde.<br><span>Geri kalanı görünmez.</span></p>
+
+  <div class="end">
+    <p>HOS’u Highly geliştiriyor. Çalışmalar sürüyor ve gelişmeleri bu sayfada paylaşacağız.</p>
+    <p class="fine">Bu sayfada anlatılanlar geliştirme sürecindeki hedefleri yansıtır. Özellikler ve zamanlama değişebilir.</p>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="foot-l"><svg class="logo" aria-hidden="true"><use href="#logo"/></svg><span>HOS — Highly tarafından geliştirilmektedir.</span></div>
+  <span>© Highly</span>
+</footer>
+
+</body>
+</html>
