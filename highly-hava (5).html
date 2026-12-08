@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Highly Hava</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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"/>
+<link rel="apple-touch-icon" href="data:image/png;base64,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"/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+/* ===== TEMALAR (dashboard ile aynı) ===== */
+[data-theme="dark"]{
+  --bg:#06070f;--s1:#0b0d1c;--s2:#0f1125;
+  --border:rgba(255,255,255,0.07);--border2:rgba(255,255,255,0.14);
+  --text:#e8e8ff;--muted:#6b6f8e;--text2:#9ca3c8;
+  --nav-bg:rgba(6,7,15,0.95);--card-hover:rgba(255,255,255,0.04);
+  --accent:#6366f1;--accent2:#a78bfa;
+  --orb1:color-mix(in srgb,var(--accent) 10%,transparent);--orb2:rgba(52,211,153,0.06);
+  --search-bg:#0f1125;--search-border:rgba(255,255,255,0.12);--pop-bg:#0d0f20;
+  --cloud:#cbd5e1;--cloud2:#6b7497;--cloud3:#8b93b0;
+}
+[data-theme="glass"]{
+  --bg:linear-gradient(135deg,#0a0f2e 0%,#0d1635 50%,#0a1628 100%);
+  --s1:rgba(255,255,255,0.06);--s2:rgba(255,255,255,0.1);
+  --border:rgba(255,255,255,0.12);--border2:rgba(255,255,255,0.2);
+  --text:#f0f4ff;--muted:rgba(255,255,255,0.5);--text2:rgba(255,255,255,0.72);
+  --nav-bg:rgba(10,15,46,0.7);--card-hover:rgba(255,255,255,0.08);
+  --accent:#818cf8;--accent2:#c4b5fd;
+  --orb1:color-mix(in srgb,var(--accent) 15%,transparent);--orb2:rgba(139,92,246,0.1);
+  --search-bg:rgba(255,255,255,0.08);--search-border:rgba(255,255,255,0.2);--pop-bg:rgba(5,8,28,0.94);
+  --cloud:#d5dcea;--cloud2:#7d87a8;--cloud3:#98a1bf;
+}
+[data-theme="light"]{
+  --bg:#f0f2f8;--s1:#ffffff;--s2:#f5f6fa;
+  --border:rgba(0,0,0,0.08);--border2:rgba(0,0,0,0.14);
+  --text:#1a1b2e;--muted:#7a7f9c;--text2:#5a5f7e;
+  --nav-bg:rgba(240,242,248,0.95);--card-hover:rgba(0,0,0,0.03);
+  --accent:#6366f1;--accent2:#4f46e5;
+  --orb1:color-mix(in srgb,var(--accent) 6%,transparent);--orb2:rgba(52,211,153,0.04);
+  --search-bg:#ffffff;--search-border:rgba(0,0,0,0.12);--pop-bg:#ffffff;
+  --cloud:#a9b6cc;--cloud2:#d3dae8;--cloud3:#6f7c93;
+}
+:root{--blue:#38bdf8;--good:#34d399;--warn:#fbbf24;--bad:#f87171}
+
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;min-height:100vh;overflow-x:hidden;transition:background .3s,color .3s}
+body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:radial-gradient(ellipse at 20% 10%,var(--orb1) 0%,transparent 55%),
+             radial-gradient(ellipse at 80% 85%,var(--orb2) 0%,transparent 55%)}
+button{font-family:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.ic{flex-shrink:0;display:inline-block;vertical-align:middle}
+
+[data-theme="glass"] .hero-card,[data-theme="glass"] .stat,[data-theme="glass"] .panel,
+[data-theme="glass"] .day-row,[data-theme="glass"] .hourly-box,[data-theme="glass"] .chip,[data-theme="glass"] .search-bar{
+  backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);box-shadow:0 8px 32px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.08)}
+[data-theme="glass"] nav{backdrop-filter:blur(30px);-webkit-backdrop-filter:blur(30px);box-shadow:0 4px 24px rgba(0,0,0,.3)}
+
+/* ===== NAV ===== */
+nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-content:space-between;
+    padding:10px 24px;background:var(--nav-bg);border-bottom:1px solid var(--border);backdrop-filter:blur(20px);transition:background .3s}
+.n-logo{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--text)}
+.n-logomark{width:30px;height:30px;border-radius:8px;background:linear-gradient(135deg,#6366f1,#4f46e5);display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-weight:800;font-size:13px;color:#fff}
+.n-brand{font-family:'Syne',sans-serif;font-weight:800;font-size:17px}
+.n-crumb{font-size:13px;color:var(--muted);padding-left:10px;border-left:1px solid var(--border2)}
+.n-right{display:flex;align-items:center;gap:8px}
+.n-icon-btn{width:36px;height:36px;background:var(--s1);border:1px solid var(--border);border-radius:10px;display:flex;align-items:center;justify-content:center;transition:all .2s;color:var(--text);text-decoration:none}
+.n-icon-btn:hover{background:var(--s2);border-color:var(--border2)}
+.n-icon-btn.spin svg{animation:spin .8s linear infinite}
+.n-avatar-btn{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#6366f1,#4f46e5);border:2px solid transparent;display:none;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-weight:800;font-size:13px;color:#fff;text-decoration:none;transition:all .2s}
+.n-avatar-btn:hover{border-color:var(--accent)}
+
+main{max-width:1040px;margin:0 auto;padding:26px 20px 70px;position:relative;z-index:2}
+
+/* ===== ARAMA ===== */
+.search-wrap{position:relative;z-index:30;max-width:680px;margin:0 auto 14px}
+.search-bar{display:flex;align-items:center;gap:12px;background:var(--search-bg);border:1.5px solid var(--search-border);border-radius:999px;padding:6px 6px 6px 20px;transition:all .25s;box-shadow:0 4px 24px rgba(0,0,0,.12)}
+.search-bar:focus-within{border-color:var(--accent);box-shadow:0 4px 32px color-mix(in srgb,var(--accent) 20%,transparent)}
+.search-input{flex:1;background:none;border:none;outline:none!important;font-family:'DM Sans',sans-serif;font-size:16px;color:var(--text);min-width:0;padding:8px 0}
+.search-input::placeholder{color:var(--muted)}
+.loc-btn{display:flex;align-items:center;gap:7px;padding:9px 16px;border-radius:999px;border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);background:color-mix(in srgb,var(--accent) 12%,transparent);color:var(--accent2);font-size:13px;font-weight:600;transition:all .2s;white-space:nowrap}
+[data-theme="light"] .loc-btn{color:var(--accent2)}
+.loc-btn:hover{background:color-mix(in srgb,var(--accent) 20%,transparent)}
+.suggest{position:absolute;top:calc(100% + 8px);left:0;right:0;background:var(--pop-bg);border:1px solid var(--border2);border-radius:16px;overflow:hidden;box-shadow:0 12px 40px rgba(0,0,0,.35);display:none}
+[data-theme="glass"] .suggest{backdrop-filter:blur(40px);-webkit-backdrop-filter:blur(40px)}
+.suggest.show{display:block}
+.sg{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:11px 18px;background:none;border:none;border-bottom:1px solid var(--border)}
+.sg:last-child{border-bottom:none}
+.sg:hover,.sg.hl{background:var(--card-hover)}
+.sg b{font-size:14px;font-weight:600;display:block}
+.sg small{font-size:12px;color:var(--muted)}
+.sg-empty{padding:14px 18px;font-size:13px;color:var(--muted)}
+
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:22px}
+.chip{display:flex;align-items:center;gap:6px;padding:7px 15px;border-radius:999px;border:1px solid var(--border);background:var(--s1);font-size:12.5px;font-weight:500;color:var(--text2);transition:all .2s}
+.chip:hover{border-color:var(--accent);color:var(--accent2)}
+.chip.on{border-color:var(--accent);color:var(--accent2);background:color-mix(in srgb,var(--accent) 10%,transparent)}
+.chip svg{color:var(--warn)}
+
+/* ===== DURUM ===== */
+.loading{text-align:center;padding:90px 0}
+.spinner{width:36px;height:36px;border:2px solid var(--border2);border-top-color:var(--accent);border-radius:50%;animation:spin .8s linear infinite;margin:0 auto 14px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.errbox{background:rgba(248,113,113,.08);border:1px solid rgba(248,113,113,.25);border-radius:16px;padding:22px;text-align:center;max-width:560px;margin:30px auto}
+.errbox h3{font-family:'Syne',sans-serif;font-size:16px;margin-bottom:6px;color:var(--bad)}
+.errbox p{font-size:13.5px;color:var(--text2);line-height:1.6;margin-bottom:14px}
+.btn{padding:10px 22px;border:none;border-radius:999px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;font-family:'Syne',sans-serif;font-size:13px;font-weight:700}
+.btn:hover{opacity:.9}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--pop-bg);border:1px solid var(--border2);padding:11px 20px;border-radius:12px;font-size:13px;z-index:300;box-shadow:0 8px 30px rgba(0,0,0,.4);display:none;max-width:90vw;text-align:center}
+
+/* ===== HERO ===== */
+#content{animation:fadeIn .35s ease}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.hero-card{position:relative;overflow:hidden;background:var(--s1);border:1px solid var(--border);border-radius:24px;padding:28px 30px 24px;isolation:isolate}
+.hero-card::before{content:'';position:absolute;inset:0;z-index:-1;opacity:1}
+.hero-card[data-sky="clear-day"]::before{background:radial-gradient(circle at 88% 0%,rgba(251,191,36,.22),transparent 55%)}
+.hero-card[data-sky="clear-night"]::before{background:radial-gradient(circle at 88% 0%,rgba(129,140,248,.28),transparent 55%)}
+.hero-card[data-sky="cloud"]::before{background:radial-gradient(circle at 88% 0%,rgba(148,163,184,.22),transparent 55%)}
+.hero-card[data-sky="fog"]::before{background:radial-gradient(circle at 88% 0%,rgba(148,163,184,.25),transparent 60%)}
+.hero-card[data-sky="rain"]::before{background:radial-gradient(circle at 88% 0%,rgba(56,189,248,.24),transparent 55%)}
+.hero-card[data-sky="snow"]::before{background:radial-gradient(circle at 88% 0%,rgba(186,230,253,.28),transparent 55%)}
+.hero-card[data-sky="storm"]::before{background:radial-gradient(circle at 88% 0%,rgba(167,139,250,.32),transparent 55%)}
+.hero-grid{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}
+.loc-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.loc-name{font-family:'Syne',sans-serif;font-size:22px;font-weight:800}
+.fav-btn{width:32px;height:32px;border-radius:50%;border:1px solid var(--border2);background:var(--s2);display:flex;align-items:center;justify-content:center;color:var(--muted);transition:all .2s}
+.fav-btn:hover{color:var(--warn);border-color:var(--warn)}
+.fav-btn.on{color:var(--warn);border-color:var(--warn);background:rgba(251,191,36,.12)}
+.loc-sub{font-size:13px;color:var(--muted);margin-top:3px}
+.temp-big{font-family:'Syne',sans-serif;font-size:clamp(72px,12vw,104px);font-weight:800;line-height:1;letter-spacing:-4px;margin:14px 0 4px}
+.temp-big sup{font-size:.36em;letter-spacing:0;font-weight:600;color:var(--muted);vertical-align:top;position:relative;top:.28em;margin-left:4px}
+.cond{font-size:19px;font-weight:500}
+.mini-row{display:flex;gap:26px;margin-top:16px;flex-wrap:wrap}
+.mini b{font-family:'Syne',sans-serif;font-size:18px;font-weight:800;display:block}
+.mini small{font-size:12px;color:var(--muted)}
+.hero-icon{animation:floaty 6s ease-in-out infinite;filter:drop-shadow(0 10px 24px color-mix(in srgb,var(--accent) 25%,transparent))}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.summary{display:flex;gap:10px;align-items:flex-start;margin-top:20px;padding:13px 16px;background:var(--s2);border:1px solid var(--border);border-radius:14px;font-size:14px;line-height:1.55;color:var(--text2)}
+.summary svg{color:var(--accent2);margin-top:2px}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.pill{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;border-radius:999px;font-size:12.5px;font-weight:600;border:1px solid}
+.pill.good{background:rgba(52,211,153,.12);color:var(--good);border-color:rgba(52,211,153,.3)}
+.pill.blue{background:rgba(56,189,248,.12);color:var(--blue);border-color:rgba(56,189,248,.3)}
+.pill.bad{background:rgba(248,113,113,.12);color:var(--bad);border-color:rgba(248,113,113,.3)}
+.pill.warn{background:rgba(251,191,36,.12);color:var(--warn);border-color:rgba(251,191,36,.3)}
+[data-theme="light"] .pill.good{color:#059669}[data-theme="light"] .pill.blue{color:#0284c7}
+[data-theme="light"] .pill.bad{color:#dc2626}[data-theme="light"] .pill.warn{color:#b45309}
+
+/* ===== BÖLÜMLER ===== */
+.sec{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:30px 0 12px}
+.sec h2{font-family:'Syne',sans-serif;font-size:16px;font-weight:800;display:flex;align-items:center;gap:9px}
+.sec h2 svg{color:var(--accent2)}
+.sec-note{font-size:12px;color:var(--muted)}
+.arrows{display:flex;gap:6px}
+.arrow-btn{width:32px;height:32px;border-radius:50%;border:1px solid var(--border);background:var(--s1);display:flex;align-items:center;justify-content:center}
+.arrow-btn:hover{border-color:var(--border2);background:var(--s2)}
+
+/* ===== İSTATİSTİK ===== */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.stat{background:var(--s1);border:1px solid var(--border);border-radius:16px;padding:15px 16px;transition:background .3s,border .3s}
+.stat-h{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--muted);margin-bottom:10px}
+.stat-h svg{color:var(--accent2)}
+.stat-v{font-family:'Syne',sans-serif;font-size:24px;font-weight:800;line-height:1.1;display:flex;align-items:baseline;gap:5px}
+.stat-v small{font-size:12px;color:var(--muted);font-weight:600}
+.stat-s{font-size:12px;color:var(--muted);margin-top:6px;line-height:1.4}
+.bar{height:6px;border-radius:3px;margin-top:10px;position:relative}
+.bar.uv{background:linear-gradient(90deg,#34d399,#fbbf24,#f87171,#c026d3)}
+.bar.aq{background:linear-gradient(90deg,#34d399,#a3e635,#fbbf24,#f97316,#f87171)}
+.bar.fill{background:var(--s2);overflow:hidden}
+.bar.fill i{display:block;height:100%;border-radius:3px;background:var(--blue)}
+.dot{position:absolute;top:50%;width:14px;height:14px;border-radius:50%;background:#fff;border:2px solid var(--s1);transform:translate(-50%,-50%);box-shadow:0 1px 4px rgba(0,0,0,.4)}
+
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.panel{background:var(--s1);border:1px solid var(--border);border-radius:16px;padding:18px 20px}
+.panel h3{font-family:'Syne',sans-serif;font-size:14px;font-weight:800;margin-bottom:12px}
+.sun-svg{width:100%;height:auto;display:block}
+.sun-meta{display:flex;justify-content:space-between;margin-top:6px;font-size:12px;color:var(--muted)}
+.sun-meta b{display:block;font-family:'Syne',sans-serif;font-size:16px;color:var(--text);font-weight:800}
+.sun-meta div:last-child{text-align:right}
+.sun-meta div:nth-child(2){text-align:center}
+.rec{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--border)}
+.rec:last-child{border-bottom:none;padding-bottom:0}.rec:first-of-type{padding-top:0}
+.rec-ic{width:36px;height:36px;border-radius:10px;background:color-mix(in srgb,var(--accent) 12%,transparent);color:var(--accent2);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.rec b{font-size:14px;font-weight:600;display:block}
+.rec span{font-size:12.5px;color:var(--muted);line-height:1.5}
+
+/* ===== SAATLİK ===== */
+.dchips{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;scrollbar-width:none}
+.dchips::-webkit-scrollbar{display:none}
+.dchip{display:flex;align-items:center;gap:8px;flex-shrink:0;padding:8px 14px;border-radius:12px;border:1px solid var(--border);background:var(--s1);font-size:12.5px;font-weight:500;color:var(--text2);transition:all .2s}
+.dchip:hover{border-color:var(--border2)}
+.dchip.on{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent);color:var(--text)}
+.dchip b{font-family:'Syne',sans-serif;font-size:13px}
+.hourly-box{background:var(--s1);border:1px solid var(--border);border-radius:16px;padding:14px 6px 12px;overflow-x:auto;scrollbar-width:thin;scrollbar-color:var(--border2) transparent}
+.hgrid{display:grid;row-gap:2px;width:max-content;padding:0 6px}
+.hc{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:12px;color:var(--muted);min-height:26px}
+.hc.t{font-weight:600;color:var(--text2)}
+.hc.t.now{color:var(--accent2)}
+.hc.t em{font-style:normal;color:var(--accent2);font-weight:700}
+.hc.i{min-height:44px}
+.hc.r{color:var(--blue);font-weight:600;min-height:34px;gap:2px}
+.hc.r .rb{width:4px;border-radius:2px;background:var(--blue);opacity:.8;min-height:2px}
+.hc.r .rt{height:20px;display:flex;align-items:flex-end}
+.hc.w{color:var(--text2);gap:2px;flex-direction:row;min-height:30px}
+.hc.past{opacity:.45}
+.hc svg.chart{display:block}
+.legend{display:flex;gap:16px;margin-top:10px;padding:0 14px;font-size:11.5px;color:var(--muted);flex-wrap:wrap}
+.legend span{display:flex;align-items:center;gap:6px}
+
+/* ===== 10 GÜNLÜK ===== */
+.days{display:flex;flex-direction:column;gap:8px}
+.day-row{display:grid;grid-template-columns:120px 44px 1.1fr 96px 1.3fr 64px;align-items:center;gap:14px;width:100%;text-align:left;background:var(--s1);border:1px solid var(--border);border-radius:14px;padding:11px 18px;transition:all .2s}
+.day-row:hover{border-color:var(--border2);background:var(--card-hover)}
+.day-row.on{border-color:var(--accent)}
+.d-name b{font-size:14px;font-weight:600;display:block}
+.d-name small{font-size:12px;color:var(--muted)}
+.d-desc{font-size:13px;color:var(--text2)}
+.d-desc small{display:block;font-size:11.5px;color:var(--blue);margin-top:2px}
+.d-rain{display:flex;align-items:center;gap:7px;font-size:12px;color:var(--blue);font-weight:600}
+.d-rain .trk{flex:1;height:4px;background:var(--s2);border-radius:2px;overflow:hidden}
+.d-rain .trk i{display:block;height:100%;background:var(--blue);border-radius:2px}
+.d-temps{display:flex;align-items:center;gap:10px;font-family:'Syne',sans-serif;font-weight:700;font-size:14px}
+.d-temps .lo{color:var(--muted);width:30px;text-align:right}
+.d-temps .hi{width:30px}
+.rng{flex:1;height:6px;border-radius:3px;background:var(--s2);position:relative}
+.rng i{position:absolute;top:0;bottom:0;border-radius:3px}
+.d-wind{display:flex;align-items:center;gap:5px;font-size:12px;color:var(--text2);justify-content:flex-end}
+
+.foot{text-align:center;font-size:12px;color:var(--muted);margin-top:34px;line-height:1.7}
+
+@media(max-width:820px){
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .two{grid-template-columns:1fr}
+  .day-row{grid-template-columns:84px 38px 1fr 1.3fr;gap:10px;padding:11px 14px}
+  .d-desc,.d-wind{display:none}
+}
+@media(max-width:560px){
+  nav{padding:10px 14px}.n-crumb{display:none}
+  main{padding:18px 14px 60px}
+  .hero-card{padding:22px 20px 20px;border-radius:20px}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-icon-wrap{position:absolute;top:18px;right:14px}
+  .hero-icon-wrap svg{width:92px;height:92px}
+  .loc-btn span{display:none}.loc-btn{padding:10px 12px}
+  .d-rain .trk{display:none}.day-row{grid-template-columns:76px 36px 44px 1fr}
+  .loc-name{font-size:19px}
+  .loc-row,.loc-sub{padding-right:100px}
+}
+@media(prefers-reduced-motion:reduce){.hero-icon,#content{animation:none}.spinner{animation-duration:1.6s}html{scroll-behavior:auto}}
+
+/* ===== v2: logo, ayrıntılar, animasyonlu gökyüzü ===== */
+.n-logomark{background:none;display:block;border-radius:0}
+.logo-svg{width:100%;height:100%;display:block}
+.hero-card{background:#334155;border-color:transparent;color:#fff;--text:#fff;--muted:rgba(255,255,255,.76);--text2:rgba(255,255,255,.92);--s2:rgba(255,255,255,.14);--border:rgba(255,255,255,.18);--border2:rgba(255,255,255,.32)}
+.hero-card[data-sky]::before{opacity:1;background:linear-gradient(160deg,var(--k1),var(--k2))}
+.hero-card[data-night="1"]::before{filter:brightness(.5)}
+.hero-card[data-sky="clear-day"]{--k1:#1d6fe8;--k2:#6cb8ff}
+.hero-card[data-sky="clear-night"]{--k1:#0b1030;--k2:#2b2a74}
+.hero-card[data-sky="cloud"]{--k1:#5b6b86;--k2:#94a3b8}
+.hero-card[data-sky="fog"]{--k1:#78879c;--k2:#98a6b9}
+.hero-card[data-sky="rain"]{--k1:#2f3b52;--k2:#566883}
+.hero-card[data-sky="snow"]{--k1:#6d86a8;--k2:#b9cbe0}
+.hero-card[data-sky="storm"]{--k1:#1b1a3a;--k2:#3d3f5e}
+.hero-card .pill.good,.hero-card .pill.blue,.hero-card .pill.bad,.hero-card .pill.warn{background:rgba(255,255,255,.16);color:#fff;border-color:rgba(255,255,255,.3)}
+.sky{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.sky .cl{position:absolute;left:-270px;height:auto;animation:drift linear infinite}
+@keyframes drift{to{transform:translateX(130vw)}}
+.sky .sun-glow,.sky .moon-glow{position:absolute;right:-70px;top:-70px;width:320px;height:320px;border-radius:50%;animation:pulse 5s ease-in-out infinite}
+.sky .sun-glow{background:radial-gradient(circle,rgba(255,238,160,.9),rgba(255,220,100,.25) 45%,transparent 70%)}
+.sky .moon-glow{background:radial-gradient(circle,rgba(200,215,255,.55),rgba(160,180,255,.15) 45%,transparent 70%)}
+@keyframes pulse{50%{transform:scale(1.12);opacity:.85}}
+.sky .star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;animation:tw 3s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
+.sky .drop{position:absolute;top:-30px;width:2px;height:18px;border-radius:2px;background:linear-gradient(rgba(186,230,253,0),rgba(186,230,253,.85));animation:fall linear infinite}
+@keyframes fall{from{transform:translate(0,-30px) rotate(14deg)}to{transform:translate(-90px,700px) rotate(14deg)}}
+.sky .flake{position:absolute;top:-10px;border-radius:50%;background:#fff;opacity:.85;animation:fall2 linear infinite,sway ease-in-out infinite alternate}
+@keyframes fall2{to{transform:translateY(700px)}}
+@keyframes sway{from{margin-left:-10px}to{margin-left:14px}}
+.sky .flash{position:absolute;inset:0;background:#fff;opacity:0;animation:flash 7s infinite}
+@keyframes flash{0%,92%,96%,100%{opacity:0}93%{opacity:.55}94.5%{opacity:.1}95%{opacity:.4}}
+.sky .fog{position:absolute;left:-30%;width:160%;height:70px;border-radius:50%;background:rgba(255,255,255,.28);filter:blur(22px);animation:fogm 16s ease-in-out infinite alternate}
+@keyframes fogm{to{transform:translateX(18%)}}
+.hero-icon .rays{transform-box:fill-box;transform-origin:center;animation:spin 20s linear infinite}
+.hero-icon .dr path{animation:drip 1s ease-in infinite}
+.hero-icon .dr path:nth-child(2){animation-delay:.25s}.hero-icon .dr path:nth-child(3){animation-delay:.5s}.hero-icon .dr path:nth-child(4){animation-delay:.75s}
+@keyframes drip{0%{transform:translateY(-5px);opacity:0}25%{opacity:1}100%{transform:translateY(9px);opacity:0}}
+.hero-icon .bolt{animation:bolt 3.2s infinite}
+@keyframes bolt{0%,88%,100%{opacity:1}90%{opacity:.15}92%{opacity:1}94%{opacity:.2}}
+.strip{display:flex;gap:4px;width:max-content;padding:0 8px}
+.sh{display:flex;flex-direction:column;align-items:center;gap:6px;min-width:62px;padding:6px 4px;font-size:12px;color:var(--muted)}
+.sh b{font-family:'Syne',sans-serif;font-size:15px;color:var(--text)}
+.sh small{min-height:14px;font-size:11px;color:var(--blue);display:flex;align-items:center;gap:2px}
+.d-wind{display:none}
+@media(min-width:821px){.day-row{grid-template-columns:110px 44px 1fr 90px 1.5fr}}
+.more{display:flex;align-items:center;justify-content:center;gap:8px;margin:28px auto 4px;padding:12px 26px;border-radius:999px;border:1px solid var(--border2);background:var(--s1);font-size:14px;font-weight:600;transition:background .2s,border-color .2s}
+.more:hover{background:var(--s2);border-color:var(--accent)}
+.more svg{transition:transform .25s}
+.more[aria-expanded="true"] svg{transform:rotate(180deg)}
+.det{animation:fadeIn .35s ease}
+@media(prefers-reduced-motion:reduce){.sky *,.hero-icon *{animation:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="hlg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#4f46e5"/></linearGradient><symbol id="i-logo" viewBox="0 0 100 100"><rect width="100" height="100" rx="30" fill="url(#hlg)"/><path fill="#fff" d="M26 35h11v10h26V35h11v28H63V53H37v10H26z"/></symbol></defs></svg>
+
+<nav>
+  <a href="dashboard.html" class="n-logo">
+    <svg class="n-logomark" viewBox="0 0 100 100"><use href="#i-logo"/></svg>
+    <span class="n-brand">Highly</span>
+    <span class="n-crumb">Hava</span>
+  </a>
+  <div class="n-right">
+    <button class="n-icon-btn" id="refreshBtn" title="Yenile" aria-label="Yenile">
+      <svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg>
+    </button>
+    <a class="n-icon-btn" href="dashboard.html" title="Dashboard" aria-label="Dashboard">
+      <svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>
+    </a>
+    <a class="n-avatar-btn" id="navAvatar" href="dashboard.html" title="Profil"></a>
+  </div>
+</nav>
+
+<main>
+  <div class="search-wrap">
+    <div class="search-bar">
+      <svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--muted)" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      <input class="search-input" id="cityInput" type="text" placeholder="Şehir ara (İstanbul, Ankara, Bursa…)" autocomplete="off" aria-label="Şehir ara"/>
+      <button class="loc-btn" id="locBtn" title="Konumumu kullan">
+        <svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l19-9-9 19-2-8-8-2z"/></svg><span>Konumum</span>
+      </button>
+    </div>
+    <div class="suggest" id="suggest"></div>
+  </div>
+  <div class="chips" id="chips"></div>
+  <div id="content"></div>
+  <p class="foot" id="foot"></p>
+</main>
+<div class="toast" id="toast"></div>
+
+<script>
+/* ============ YARDIMCILAR ============ */
+const $ = id => document.getElementById(id);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store = {
+  get(k, d){ try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch(e){ return d; } },
+  set(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} }
+};
+const rd = Math.round;
+const DAYS = ['Pazar','Pazartesi','Salı','Çarşamba','Perşembe','Cuma','Cumartesi'];
+const DS   = ['Paz','Pzt','Sal','Çar','Per','Cum','Cmt'];
+const MON  = ['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
+const pd   = s => { const [y,m,d] = s.slice(0,10).split('-').map(Number); return new Date(y, m-1, d); };
+const hhmm = s => s.slice(11,16);
+const mins = s => { const [h,m] = hhmm(s).split(':').map(Number); return h*60 + m; };
+const dayName = (i, s) => i === 0 ? 'Bugün' : i === 1 ? 'Yarın' : DAYS[pd(s).getDay()];
+const dirName = d => ['Kuzey','Kuzeydoğu','Doğu','Güneydoğu','Güney','Güneybatı','Batı','Kuzeybatı'][rd((d % 360) / 45) % 8];
+
+(function(){
+  let u = null;
+  try { u = JSON.parse(localStorage.getItem('highly_user') || 'null'); } catch(e){}
+  if (u && u.name) {
+    const av = $('navAvatar');
+    av.style.display = 'flex';
+    if (u.avatarEmoji) { av.textContent = u.avatarEmoji; av.style.background = 'transparent'; av.style.fontSize = '18px'; }
+    else { av.textContent = u.name[0].toUpperCase(); if (u.avatarBg) av.style.background = u.avatarBg; }
+  }
+})();
+let toastT;
+function toast(m){ const t = $('toast'); t.textContent = m; t.style.display = 'block'; clearTimeout(toastT); toastT = setTimeout(() => t.style.display = 'none', 3200); }
+
+/* ============ İKONLAR ============ */
+const I = {
+  drop:'<path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/>',
+  wind:'<path d="M17.7 7.7a2.5 2.5 0 1 1 1.8 4.3H2"/><path d="M9.6 4.6A2 2 0 1 1 11 8H2"/><path d="M12.6 19.4A2 2 0 1 0 14 16H2"/>',
+  gauge:'<path d="M12 14l4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/>',
+  eye:'<path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/>',
+  sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>',
+  cloud:'<path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9z"/>',
+  umbrella:'<path d="M22 12a10.06 10.06 0 0 0-20 0z"/><path d="M12 12v8a2 2 0 0 0 4 0"/><path d="M12 2v1"/>',
+  leaf:'<path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>',
+  shirt:'<path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/>',
+  car:'<path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M9 17h6"/>',
+  sunrise:'<path d="M12 2v8"/><path d="M4.93 10.93l1.41 1.41"/><path d="M2 18h2"/><path d="M20 18h2"/><path d="M19.07 10.93l-1.41 1.41"/><path d="M22 22H2"/><path d="M8 6l4-4 4 4"/><path d="M16 18a4 4 0 0 0-8 0"/>',
+  star:'<path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>',
+  down:'<path d="M6 9l6 6 6-6"/>', left:'<path d="M15 18l-6-6 6-6"/>', right:'<path d="M9 18l6-6-6-6"/>',
+  alert:'<path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4M12 17h.01"/>',
+  info:'<circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/>',
+  clock:'<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',
+  cal:'<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>',
+  therm:'<path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0z"/>',
+  arrow:'<path d="M12 19V5"/><path d="M5 12l7-7 7 7"/>',
+  pin:'<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/>',
+  bolt:'<path d="M13 2L3 14h9l-1 8 10-12h-9z"/>'
+};
+const ic = (n, s = 18, extra = '') => '<svg class="ic" width="' + s + '" height="' + s + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ' + extra + '>' + I[n] + '</svg>';
+
+/* Hava ikonları — özel SVG */
+function cloudShape(tx, ty, sc, fill){
+  return '<g transform="translate(' + tx + ' ' + ty + ') scale(' + sc + ')" fill="' + fill + '"><circle cx="24" cy="38" r="9"/><circle cx="35" cy="31" r="12"/><circle cx="46" cy="39" r="8"/><rect x="24" y="38" width="22" height="9"/></g>';
+}
+function sunShape(cx, cy, r){
+  let rays = '';
+  for (let k = 0; k < 8; k++) {
+    const a = k * Math.PI / 4, c = Math.cos(a), s = Math.sin(a);
+    rays += '<line x1="' + (cx + c*(r+4)).toFixed(1) + '" y1="' + (cy + s*(r+4)).toFixed(1) + '" x2="' + (cx + c*(r+8)).toFixed(1) + '" y2="' + (cy + s*(r+8)).toFixed(1) + '"/>';
+  }
+  return '<circle cx="' + cx + '" cy="' + cy + '" r="' + r + '" fill="#fbbf24"/><g class="rays" stroke="#fbbf24" stroke-width="2.6" stroke-linecap="round">' + rays + '</g>';
+}
+function moonShape(tx, ty, sc){
+  return '<path transform="translate(' + tx + ' ' + ty + ') scale(' + sc + ')" fill="#fde68a" d="M36 12A19 19 0 1 0 52 40 15 15 0 0 1 36 12z"/>';
+}
+function wIcon(type, day, size){
+  size = size || 48;
+  const C = 'var(--cloud)', C2 = 'var(--cloud2)', C3 = 'var(--cloud3)';
+  let g = '';
+  const drops = (n, len, col) => { let s = ''; for (let k = 0; k < n; k++) { const x = 22 + k * (n === 4 ? 7 : 9); s += '<path d="M' + x + ' 45l-2 ' + len + '" />'; } return '<g class="dr" stroke="' + col + '" stroke-width="2.6" stroke-linecap="round">' + s + '</g>'; };
+  switch (type) {
+    case 'clear':   g = day ? sunShape(32, 32, 11) : moonShape(6, 4, .95); break;
+    case 'partly':  g = (day ? sunShape(24, 24, 8) : moonShape(-2, -6, .7)) + cloudShape(5, 7, .92, C); break;
+    case 'cloud':   g = cloudShape(-5, -9, .78, C2) + cloudShape(2, 4, .95, C); break;
+    case 'fog':     g = cloudShape(0, -9, 1, C) + '<g stroke="' + C2 + '" stroke-width="2.6" stroke-linecap="round"><path d="M14 44h30"/><path d="M20 50h30"/><path d="M14 56h26"/></g>'; break;
+    case 'drizzle': g = cloudShape(0, -9, 1, C) + drops(3, 5, '#7dd3fc'); break;
+    case 'rain':    g = cloudShape(0, -9, 1, C) + drops(3, 8, '#38bdf8'); break;
+    case 'heavy':   g = cloudShape(0, -9, 1, C3) + drops(4, 11, '#0ea5e9'); break;
+    case 'sleet':   g = cloudShape(0, -9, 1, C) + '<g stroke="#38bdf8" stroke-width="2.6" stroke-linecap="round"><path d="M24 45l-2 7"/><path d="M42 45l-2 7"/></g><g fill="#7dd3fc"><circle cx="33" cy="49" r="2.2"/><circle cx="33" cy="57" r="2.2"/></g>'; break;
+    case 'snow':    g = cloudShape(0, -9, 1, C) + '<g fill="#7dd3fc"><circle cx="24" cy="48" r="2.4"/><circle cx="34" cy="54" r="2.4"/><circle cx="44" cy="48" r="2.4"/><circle cx="28" cy="60" r="2"/><circle cx="40" cy="60" r="2"/></g>'; break;
+    case 'storm':   g = cloudShape(0, -9, 1, C3) + '<polygon class="bolt" points="35,38 27,51 33,51 30,62 42,46 35,46 38,38" fill="#fbbf24"/>'; break;
+    default:        g = cloudShape(0, 0, 1, C);
+  }
+  return '<svg class="ic" width="' + size + '" height="' + size + '" viewBox="0 0 64 64" aria-hidden="true">' + g + '</svg>';
+}
+
+/* Animasyonlu gökyüzü katmanı */
+function skyFx(type, day){
+  const R = (a, b) => a + Math.random() * (b - a);
+  let h = '';
+  const rep = (n, f) => { for (let k = 0; k < n; k++) h += f(); };
+  const cloud = (n, op) => rep(n, () => '<svg class="cl" style="top:' + R(0, 50).toFixed(0) + '%;width:' + R(150, 260).toFixed(0) + 'px;opacity:' + op + ';animation-duration:' + R(40, 85).toFixed(0) + 's;animation-delay:-' + R(0, 80).toFixed(0) + 's" viewBox="12 16 46 34">' + cloudShape(0, 0, 1, '#fff') + '</svg>');
+  const drops = n => rep(n, () => '<i class="drop" style="left:' + R(0, 115).toFixed(1) + '%;animation-duration:' + R(.55, .95).toFixed(2) + 's;animation-delay:-' + R(0, 1).toFixed(2) + 's"></i>');
+  const flakes = n => rep(n, () => { const z = R(3, 7).toFixed(1); return '<i class="flake" style="left:' + R(0, 100).toFixed(1) + '%;width:' + z + 'px;height:' + z + 'px;animation-duration:' + R(5, 10).toFixed(1) + 's;animation-delay:-' + R(0, 10).toFixed(1) + 's"></i>'; });
+  const stars = n => rep(n, () => '<i class="star" style="left:' + R(0, 100).toFixed(1) + '%;top:' + R(0, 85).toFixed(1) + '%;animation-delay:-' + R(0, 3).toFixed(1) + 's;animation-duration:' + R(2, 4.5).toFixed(1) + 's"></i>');
+  if (type === 'clear' || type === 'partly') { if (day) h += '<i class="sun-glow"></i>'; else { h += '<i class="moon-glow"></i>'; stars(50); } cloud(type === 'partly' ? 4 : 1, day ? .5 : .22); }
+  else if (type === 'cloud') cloud(6, .5);
+  else if (type === 'fog') { rep(4, () => '<i class="fog" style="top:' + R(5, 80).toFixed(0) + '%;animation-delay:-' + R(0, 14).toFixed(0) + 's"></i>'); cloud(2, .3); }
+  else if (type === 'snow') { cloud(4, .4); flakes(55); }
+  else if (type === 'sleet') { cloud(4, .45); drops(25); flakes(18); }
+  else { cloud(5, .45); drops(type === 'heavy' || type === 'storm' ? 75 : type === 'drizzle' ? 26 : 48); if (type === 'storm') h += '<i class="flash"></i>'; }
+  return '<div class="sky" aria-hidden="true">' + h + '</div>';
+}
+
+/* WMO hava kodları */
+const WMO = {0:['Açık','clear'],1:['Çoğunlukla açık','clear'],2:['Parçalı bulutlu','partly'],3:['Kapalı','cloud'],
+  45:['Sisli','fog'],48:['Kırağılı sis','fog'],51:['Hafif çise','drizzle'],53:['Çise','drizzle'],55:['Yoğun çise','drizzle'],
+  56:['Dondurucu çise','sleet'],57:['Dondurucu çise','sleet'],61:['Hafif yağmur','rain'],63:['Yağmur','rain'],65:['Kuvvetli yağmur','heavy'],
+  66:['Dondurucu yağmur','sleet'],67:['Dondurucu yağmur','sleet'],71:['Hafif kar','snow'],73:['Kar yağışı','snow'],75:['Yoğun kar','snow'],
+  77:['Kar taneleri','snow'],80:['Hafif sağanak','rain'],81:['Sağanak','rain'],82:['Şiddetli sağanak','heavy'],
+  85:['Kar sağanağı','snow'],86:['Yoğun kar sağanağı','snow'],95:['Gök gürültülü fırtına','storm'],96:['Dolu ile fırtına','storm'],99:['Şiddetli dolu fırtınası','storm']};
+const wm = c => WMO[c] || ['Bilinmiyor','cloud'];
+const SNOW = [71,73,75,77,85,86];
+function skyOf(type, day){
+  if (type === 'clear' || type === 'partly') return (type === 'clear' && !day) ? 'clear-night' : (day ? 'clear-day' : 'clear-night');
+  if (type === 'cloud') return 'cloud';
+  if (type === 'fog') return 'fog';
+  if (type === 'snow') return 'snow';
+  if (type === 'storm') return 'storm';
+  return 'rain';
+}
+
+/* ============ DURUM ============ */
+const DEFAULT_CITIES = [
+  {name:'İstanbul', lat:41.0138, lon:28.9497, country:'Türkiye'},
+  {name:'Ankara',   lat:39.9199, lon:32.8543, country:'Türkiye'},
+  {name:'İzmir',    lat:38.4127, lon:27.1384, country:'Türkiye'},
+  {name:'Bursa',    lat:40.1826, lon:29.0665, country:'Türkiye'},
+  {name:'Antalya',  lat:36.8969, lon:30.7133, country:'Türkiye'},
+  {name:'Kocaeli',  lat:40.7654, lon:29.9408, country:'Türkiye'}
+];
+const S = { loc:null, w:null, aq:null, idx:0, view:-1, det:false, sg:[], sgHl:-1, favs: store.get('highly_hava_favs', []) };
+const sameLoc = (a, b) => Math.abs(a.lat - b.lat) < 0.02 && Math.abs(a.lon - b.lon) < 0.02;
+
+/* ============ AYARLAR (dashboard ile ortak: tema, vurgu rengi, °C/°F) ============ */
+const U = {f:false};
+const mq = window.matchMedia('(prefers-color-scheme: dark)');
+function readPrefs(){
+  let p = {}, raw = null, acc = null;
+  try { p = JSON.parse(localStorage.getItem('highly_settings') || '{}') || {}; raw = localStorage.getItem('highly_theme'); acc = localStorage.getItem('highly_accent'); } catch(e){}
+  let th = p.theme || raw || 'dark';
+  if (th === 'auto') th = mq.matches ? 'dark' : 'light';
+  if (th !== 'light') th = 'dark';
+  return {th, acc: p.accent || acc || '#6366f1', f: p.unit === 'f'};
+}
+function applyPrefs(){
+  const p = readPrefs(), r = document.documentElement;
+  r.setAttribute('data-theme', p.th);
+  r.style.setProperty('--accent', p.acc);
+  r.style.setProperty('--accent2', 'color-mix(in srgb,' + p.acc + ' 62%,' + (p.th === 'dark' ? '#fff' : '#000') + ')');
+  if (p.f !== U.f) { U.f = p.f; if (S.w) render(); }
+}
+const tc = c => rd(U.f ? c * 9 / 5 + 32 : c);
+window.addEventListener('storage', applyPrefs);
+if (mq.addEventListener) mq.addEventListener('change', applyPrefs);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) applyPrefs(); });
+applyPrefs();
+
+async function getJSON(url, ms){
+  const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), ms || 12000);
+  try { const r = await fetch(url, {signal: ctl.signal}); if (!r.ok) throw new Error('HTTP ' + r.status); return await r.json(); }
+  finally { clearTimeout(t); }
+}
+function fcURL(l){
+  return 'https://api.open-meteo.com/v1/forecast?latitude=' + l.lat + '&longitude=' + l.lon +
+  '&current=temperature_2m,relative_humidity_2m,apparent_temperature,is_day,precipitation,weather_code,cloud_cover,pressure_msl,wind_speed_10m,wind_direction_10m,wind_gusts_10m' +
+  '&hourly=temperature_2m,apparent_temperature,relative_humidity_2m,dew_point_2m,precipitation_probability,precipitation,weather_code,visibility,wind_speed_10m,wind_direction_10m,uv_index,is_day' +
+  '&daily=weather_code,temperature_2m_max,temperature_2m_min,sunrise,sunset,daylight_duration,uv_index_max,precipitation_sum,precipitation_probability_max,wind_speed_10m_max,wind_gusts_10m_max' +
+  '&timezone=auto&forecast_days=10&wind_speed_unit=kmh';
+}
+function aqURL(l){ return 'https://air-quality-api.open-meteo.com/v1/air-quality?latitude=' + l.lat + '&longitude=' + l.lon + '&current=european_aqi,pm10,pm2_5&timezone=auto'; }
+
+async function load(loc, silent){
+  S.loc = loc; store.set('highly_hava_loc', loc);
+  if (!silent) { $('content').innerHTML = '<div class="loading"><div class="spinner"></div><p style="color:var(--muted);font-size:13px">Hava durumu yükleniyor…</p></div>'; }
+  $('refreshBtn').classList.add('spin');
+  try {
+    const [w, aq] = await Promise.all([getJSON(fcURL(loc)), getJSON(aqURL(loc)).catch(() => null)]);
+    if (!w || !w.current || !w.hourly || !w.daily) throw new Error('Veri eksik');
+    S.w = w; S.aq = aq;
+    const cur = w.current.time.slice(0,13);
+    let idx = w.hourly.time.findIndex(t => t.slice(0,13) === cur);
+    S.idx = idx < 0 ? 0 : idx;
+    if (!silent) S.view = -1;
+    render();
+    renderChips();
+  } catch (e) {
+    if (silent) { toast('Hava verisi yenilenemedi.'); }
+    else $('content').innerHTML = '<div class="errbox"><h3>Hava durumu alınamadı</h3><p>İnternet bağlantını kontrol et ve tekrar dene. Sorun sürerse biraz sonra yeniden dene.</p><button class="btn" id="retryBtn">Tekrar dene</button></div>';
+    const rb = $('retryBtn'); if (rb) rb.onclick = () => load(loc);
+  } finally { $('refreshBtn').classList.remove('spin'); }
+}
+
+/* ============ KONUM / ARAMA ============ */
+async function reverseName(lat, lon){
+  try {
+    const d = await getJSON('https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=' + lat + '&longitude=' + lon + '&localityLanguage=tr', 8000);
+    const name = d.city || d.locality || d.principalSubdivision || 'Konumum';
+    const sub = [d.principalSubdivision && d.principalSubdivision !== name ? d.principalSubdivision : '', d.countryName].filter(Boolean).join(', ');
+    return {name, country: sub};
+  } catch (e) { return {name:'Konumum', country: lat.toFixed(2) + ', ' + lon.toFixed(2)}; }
+}
+function geolocate(){
+  return new Promise((res, rej) => {
+    if (!navigator.geolocation) return rej(new Error('unsupported'));
+    navigator.geolocation.getCurrentPosition(p => res({lat:p.coords.latitude, lon:p.coords.longitude}), rej, {timeout:9000, maximumAge:300000});
+  });
+}
+async function useMyLocation(){
+  $('locBtn').disabled = true;
+  try {
+    const p = await geolocate(); const n = await reverseName(p.lat, p.lon);
+    await load({lat:p.lat, lon:p.lon, name:n.name, country:n.country, mine:true});
+  } catch (e) {
+    try {
+      const g = await getJSON('https://ipapi.co/json/', 6000);
+      if (!g.latitude) throw 0;
+      await load({lat:g.latitude, lon:g.longitude, name:g.city || 'Konumum', country:g.country_name || '', mine:true});
+      toast('Tam konum alınamadı, yaklaşık konum gösteriliyor.');
+    } catch (e2) { toast('Konum alınamadı. Şehir arayarak devam edebilirsin.'); if (!S.loc) load(DEFAULT_CITIES[0]); }
+  } finally { $('locBtn').disabled = false; }
+}
+$('locBtn').onclick = useMyLocation;
+
+async function geocode(q){
+  const d = await getJSON('https://geocoding-api.open-meteo.com/v1/search?name=' + encodeURIComponent(q) + '&count=6&language=tr&format=json', 8000);
+  return (d.results || []).map(r => ({name:r.name, lat:r.latitude, lon:r.longitude, country:[r.admin1 && r.admin1 !== r.name ? r.admin1 : '', r.country].filter(Boolean).join(', ')}));
+}
+let sgT;
+const inp = $('cityInput'), sg = $('suggest');
+function closeSg(){ sg.classList.remove('show'); S.sgHl = -1; }
+function renderSg(){
+  if (!S.sg.length) { sg.innerHTML = '<div class="sg-empty">Sonuç bulunamadı. Farklı yazmayı dene.</div>'; }
+  else sg.innerHTML = S.sg.map((c, i) => '<button class="sg' + (i === S.sgHl ? ' hl' : '') + '" data-i="' + i + '">' + ic('pin', 18, 'style="color:var(--accent2)"') + '<span><b>' + esc(c.name) + '</b><small>' + esc(c.country) + '</small></span></button>').join('');
+  sg.classList.add('show');
+  sg.querySelectorAll('.sg').forEach(b => b.onclick = () => pick(S.sg[+b.dataset.i]));
+}
+function pick(c){ if (!c) return; closeSg(); inp.value = ''; inp.blur(); load(c); }
+inp.addEventListener('input', () => {
+  clearTimeout(sgT); const q = inp.value.trim();
+  if (q.length < 2) return closeSg();
+  sgT = setTimeout(async () => { try { S.sg = await geocode(q); S.sgHl = -1; renderSg(); } catch (e) { closeSg(); } }, 250);
+});
+inp.addEventListener('keydown', async e => {
+  if (e.key === 'ArrowDown' && S.sg.length) { e.preventDefault(); S.sgHl = (S.sgHl + 1) % S.sg.length; renderSg(); }
+  else if (e.key === 'ArrowUp' && S.sg.length) { e.preventDefault(); S.sgHl = (S.sgHl - 1 + S.sg.length) % S.sg.length; renderSg(); }
+  else if (e.key === 'Escape') closeSg();
+  else if (e.key === 'Enter') {
+    e.preventDefault();
+    if (S.sg.length && sg.classList.contains('show')) return pick(S.sg[S.sgHl >= 0 ? S.sgHl : 0]);
+    const q = inp.value.trim(); if (!q) return;
+    try { const r = await geocode(q); if (r.length) pick(r[0]); else toast('Şehir bulunamadı.'); } catch (er) { toast('Arama yapılamadı. Bağlantını kontrol et.'); }
+  }
+});
+document.addEventListener('click', e => { if (!e.target.closest('.search-wrap')) closeSg(); });
+
+function renderChips(){
+  const favs = S.favs.slice(0, 6);
+  const defs = DEFAULT_CITIES.filter(d => !favs.some(f => sameLoc(f, d)));
+  const list = favs.map(f => ({...f, fav:true})).concat(defs).slice(0, 8);
+  $('chips').innerHTML = list.map((c, i) => '<button class="chip' + (S.loc && sameLoc(S.loc, c) ? ' on' : '') + '" data-i="' + i + '">' + (c.fav ? ic('star', 13, 'fill="currentColor"') : '') + esc(c.name) + '</button>').join('');
+  $('chips').querySelectorAll('.chip').forEach(b => b.onclick = () => load(list[+b.dataset.i]));
+}
+function toggleFav(){
+  const i = S.favs.findIndex(f => sameLoc(f, S.loc));
+  if (i >= 0) { S.favs.splice(i, 1); toast('Favorilerden çıkarıldı.'); }
+  else { S.favs.unshift({name:S.loc.name, lat:S.loc.lat, lon:S.loc.lon, country:S.loc.country || ''}); S.favs = S.favs.slice(0, 8); toast('Favorilere eklendi.'); }
+  store.set('highly_hava_favs', S.favs); renderChips();
+  const b = $('favBtn'); if (b) b.classList.toggle('on', S.favs.some(f => sameLoc(f, S.loc)));
+}
+
+/* ============ HESAPLAMALAR ============ */
+function uvLevel(uv){
+  if (uv < 3)  return {t:'Düşük', pct:uv / 11 * 100};
+  if (uv < 6)  return {t:'Orta', pct:uv / 11 * 100};
+  if (uv < 8)  return {t:'Yüksek', pct:uv / 11 * 100};
+  if (uv < 11) return {t:'Çok yüksek', pct:uv / 11 * 100};
+  return {t:'Aşırı', pct:100};
+}
+function aqLevel(v){
+  const T = [20,40,60,80,100], L = ['Çok iyi','İyi','Orta','Kötü','Çok kötü','Tehlikeli'];
+  let k = T.findIndex(x => v <= x); if (k < 0) k = 5; return {t:L[k], pct:Math.min(v, 120) / 120 * 100};
+}
+function roadOf(t, precip, snow){
+  if (snow || t < -2) return {t:'Karlı veya buzlu yol', c:'bad', tip:'Çok yavaş git, ani fren ve direksiyondan kaçın.'};
+  if (t < 2)          return {t:'Buzlanma riski', c:'bad', tip:'Köprü ve gölgeli yollarda buzlanma olabilir, yavaş git.'};
+  if (precip > 0.5)   return {t:'Islak yol', c:'blue', tip:'Takip mesafeni artır, farları aç.'};
+  if (precip > 0)     return {t:'Hafif ıslak yol', c:'blue', tip:'Yol kaygan olabilir, dikkatli sür.'};
+  return {t:'Kuru yol', c:'good', tip:'Sürüş koşulları rahat.'};
+}
+function clothing(f){
+  if (f <= 0)  return ['Kat kat giyin', 'Kalın mont, bere ve eldiven al.'];
+  if (f < 8)   return ['Mont giy', 'Kazak ve kalın bir mont iyi gider.'];
+  if (f < 15)  return ['Ceket yeter', 'İnce mont veya ceket, altına kazak giy.'];
+  if (f < 22)  return ['Hafif giyin', 'Sweatshirt veya ince ceket yeterli.'];
+  if (f < 29)  return ['Tişört havası', 'İnce ve rahat kıyafetler uygun.'];
+  return ['Serin kal', 'Açık renk, ince giysiler giy ve bol su iç.'];
+}
+function summaryText(w){
+  const h = w.hourly, i0 = S.idx, end = Math.min(i0 + 24, h.time.length);
+  const nowP = w.current.precipitation > 0;
+  const isSn = k => SNOW.includes(h.weather_code[k]);
+  if (nowP) {
+    for (let k = i0 + 1; k < end; k++) if ((h.precipitation[k] || 0) < 0.1 && (h.precipitation_probability[k] || 0) < 35)
+      return (SNOW.includes(w.current.weather_code) ? 'Kar' : 'Yağış') + ' yaklaşık ' + hhmm(h.time[k]) + ' civarında dinebilir.';
+    return 'Önümüzdeki 24 saat boyunca yağış sürebilir.';
+  }
+  for (let k = i0 + 1; k < end; k++) if ((h.precipitation_probability[k] || 0) >= 50 || (h.precipitation[k] || 0) >= 0.3)
+    return (isSn(k) ? 'Kar' : 'Yağmur') + ' ' + hhmm(h.time[k]) + ' civarında başlayabilir (olasılık %' + (h.precipitation_probability[k] || 0) + ').';
+  return 'Önümüzdeki 24 saatte belirgin bir yağış beklenmiyor.';
+}
+function alertsOf(w){
+  const h = w.hourly, d = w.daily, out = [], i0 = S.idx, end = Math.min(i0 + 24, h.time.length);
+  let storm = -1, snow = -1, minT = 99, maxF = -99;
+  for (let k = i0; k < end; k++) {
+    if (storm < 0 && h.weather_code[k] >= 95) storm = k;
+    if (snow < 0 && SNOW.includes(h.weather_code[k])) snow = k;
+    minT = Math.min(minT, h.temperature_2m[k]); maxF = Math.max(maxF, h.apparent_temperature[k]);
+  }
+  if (storm >= 0) out.push({c:'bad', ic:'bolt', t:'Gök gürültülü fırtına bekleniyor (' + hhmm(h.time[storm]) + ' civarı)'});
+  if (snow >= 0) out.push({c:'blue', ic:'cloud', t:'Kar yağışı bekleniyor (' + hhmm(h.time[snow]) + ' civarı)'});
+  if (d.wind_gusts_10m_max[0] >= 60) out.push({c:'warn', ic:'wind', t:'Kuvvetli rüzgar: hamleler ' + rd(d.wind_gusts_10m_max[0]) + ' km/s'});
+  if (minT <= 0) out.push({c:'blue', ic:'therm', t:'Dondurucu hava: en düşük ' + tc(minT) + '°'});
+  if (maxF >= 35) out.push({c:'bad', ic:'sun', t:'Aşırı sıcak: hissedilen ' + tc(maxF) + '°'});
+  if (d.uv_index_max[0] >= 8) out.push({c:'warn', ic:'sun', t:'Çok yüksek UV (' + rd(d.uv_index_max[0]) + ')'});
+  return out;
+}
+
+/* ============ RENDER ============ */
+function render(){
+  const w = S.w, c = w.current, h = w.hourly, d = w.daily, i0 = S.idx;
+  const day = !!c.is_day, [cond, type] = wm(c.weather_code);
+  const road = roadOf(c.temperature_2m, c.precipitation, SNOW.includes(c.weather_code));
+  const isFav = S.favs.some(f => sameLoc(f, S.loc));
+  const date = pd(c.time);
+  const alerts = alertsOf(w);
+
+  const hero =
+  '<div class="hero-card" data-sky="' + skyOf(type, day) + '" data-night="' + ((!day && type !== 'clear' && type !== 'partly') ? 1 : 0) + '">' + skyFx(type, day) + '<div class="hero-grid"><div>' +
+    '<div class="loc-row"><span class="loc-name">' + esc(S.loc.name) + '</span>' +
+    '<button class="fav-btn' + (isFav ? ' on' : '') + '" id="favBtn" title="Favorilere ekle / çıkar" aria-label="Favori">' + ic('star', 15, isFav ? 'fill="currentColor"' : '') + '</button></div>' +
+    '<div class="loc-sub">' + esc(S.loc.country || '') + (S.loc.country ? ' · ' : '') + DAYS[date.getDay()] + ' ' + date.getDate() + ' ' + MON[date.getMonth()] + ', yerel saat ' + hhmm(c.time) + '</div>' +
+    '<div class="temp-big">' + tc(c.temperature_2m) + '<sup>°' + (U.f ? 'F' : 'C') + '</sup></div>' +
+    '<div class="cond">' + cond + '</div>' +
+    '<div class="mini-row">' +
+      '<div class="mini"><b>' + tc(c.apparent_temperature) + '°</b><small>Hissedilen</small></div>' +
+      '<div class="mini"><b>' + tc(d.temperature_2m_max[0]) + '°</b><small>En yüksek</small></div>' +
+      '<div class="mini"><b>' + tc(d.temperature_2m_min[0]) + '°</b><small>En düşük</small></div>' +
+    '</div></div>' +
+    '<div class="hero-icon-wrap"><div class="hero-icon">' + wIcon(type, day, 150) + '</div></div></div>' +
+    '<div class="summary">' + ic('info', 18) + '<span>' + summaryText(w) + '</span></div>' +
+    '<div class="pills">' +
+      alerts.map(a => '<span class="pill ' + a.c + '">' + ic(a.ic, 15) + esc(a.t) + '</span>').join('') + '</div>' +
+  '</div>';
+
+  /* istatistikler */
+  const uv = h.uv_index[i0] || 0, ul = uvLevel(uv);
+  const vis = (h.visibility[i0] || 0) / 1000;
+  const visT = vis >= 10 ? 'Çok iyi' : vis >= 4 ? 'İyi' : vis >= 1 ? 'Düşük' : 'Çok düşük';
+  const pr = c.pressure_msl, prT = pr < 1009 ? 'Düşük basınç' : pr > 1022 ? 'Yüksek basınç' : 'Normal basınç';
+  const aqv = S.aq && S.aq.current && S.aq.current.european_aqi != null ? S.aq.current.european_aqi : null;
+  const al = aqv != null ? aqLevel(aqv) : null;
+  const pmax = d.precipitation_probability_max[0] || 0;
+  const stat = (icn, lbl, val, unit, sub, extra) => '<div class="stat"><div class="stat-h">' + ic(icn, 17) + lbl + '</div><div class="stat-v">' + val + (unit ? '<small>' + unit + '</small>' : '') + '</div><div class="stat-s">' + sub + '</div>' + (extra || '') + '</div>';
+  const stats = '<div class="stats">' +
+    stat('drop', 'Nem', c.relative_humidity_2m, '%', 'Çiğ noktası ' + tc(h.dew_point_2m[i0]) + '°', '<div class="bar fill"><i style="width:' + c.relative_humidity_2m + '%"></i></div>') +
+    stat('wind', 'Rüzgar', rd(c.wind_speed_10m), 'km/s', dirName(c.wind_direction_10m) + ' yönünden · hamle ' + rd(c.wind_gusts_10m) + ' km/s', '') +
+    stat('gauge', 'Basınç', rd(pr), 'hPa', prT, '') +
+    stat('eye', 'Görüş', vis >= 20 ? '20+' : vis.toFixed(1), 'km', visT, '') +
+    stat('sun', 'UV indeksi', rd(uv), '', ul.t + ' · gün içi en çok ' + rd(d.uv_index_max[0]), '<div class="bar uv"><span class="dot" style="left:' + Math.max(4, Math.min(96, ul.pct)) + '%"></span></div>') +
+    stat('cloud', 'Bulutluluk', c.cloud_cover, '%', c.cloud_cover < 25 ? 'Gökyüzü açık' : c.cloud_cover < 70 ? 'Parçalı bulut' : 'Kapalı gökyüzü', '<div class="bar fill"><i style="width:' + c.cloud_cover + '%;background:var(--cloud3)"></i></div>') +
+    stat('umbrella', 'Bugünkü yağış', d.precipitation_sum[0].toFixed(1), 'mm', 'Yağış ihtimali en çok %' + pmax, '<div class="bar fill"><i style="width:' + pmax + '%"></i></div>') +
+    stat('leaf', 'Hava kalitesi', aqv != null ? rd(aqv) : '–', aqv != null ? 'AQI' : '', aqv != null ? al.t + (S.aq.current.pm2_5 != null ? ' · PM2.5 ' + rd(S.aq.current.pm2_5) : '') : 'Veri alınamadı', aqv != null ? '<div class="bar aq"><span class="dot" style="left:' + Math.max(4, Math.min(96, al.pct)) + '%"></span></div>' : '') +
+  '</div>';
+
+  /* güneş yayı */
+  const sr = mins(d.sunrise[0]), ss = mins(d.sunset[0]), nowM = mins(c.time);
+  const p = (nowM - sr) / (ss - sr), pc = Math.max(0, Math.min(1, p));
+  const px = 150 - 100 * Math.cos(Math.PI * pc), py = 110 - 100 * Math.sin(Math.PI * pc);
+  const dl = d.daylight_duration[0], dlT = Math.floor(dl / 3600) + ' sa ' + rd((dl % 3600) / 60) + ' dk';
+  const sunSvg = '<svg class="sun-svg" viewBox="0 0 300 124" aria-hidden="true">' +
+    '<path d="M50 110A100 100 0 0 1 250 110" fill="none" stroke="var(--border2)" stroke-width="2" stroke-dasharray="3 5"/>' +
+    (pc > 0 ? '<path d="M50 110A100 100 0 0 1 ' + px.toFixed(1) + ' ' + py.toFixed(1) + '" fill="none" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/>' : '') +
+    '<line x1="10" y1="110" x2="290" y2="110" stroke="var(--border2)" stroke-width="1.5"/>' +
+    (p >= 0 && p <= 1 ? '<circle cx="' + px.toFixed(1) + '" cy="' + py.toFixed(1) + '" r="9" fill="#fbbf24"/><circle cx="' + px.toFixed(1) + '" cy="' + py.toFixed(1) + '" r="15" fill="#fbbf24" opacity=".2"/>' : '<circle cx="' + (p < 0 ? 50 : 250) + '" cy="110" r="7" fill="var(--muted)" opacity=".6"/>') +
+    '</svg>';
+  const sunPanel = '<div class="panel"><h3>Gün ışığı</h3>' + sunSvg +
+    '<div class="sun-meta"><div>' + ic('sunrise', 15) + '<b>' + hhmm(d.sunrise[0]) + '</b>Gün doğumu</div>' +
+    '<div><b>' + dlT + '</b>Gün uzunluğu</div>' +
+    '<div>' + ic('sunrise', 15, 'style="transform:scaleY(-1)"') + '<b>' + hhmm(d.sunset[0]) + '</b>Gün batımı</div></div></div>';
+
+  /* öneriler */
+  const recs = [];
+  const cl = clothing(c.apparent_temperature); recs.push(['shirt', cl[0], cl[1]]);
+  if (pmax >= 50) recs.push(['umbrella', 'Şemsiye al', 'Bugün yağış ihtimali %' + pmax + (d.precipitation_sum[0] >= 0.1 ? ', toplam ' + d.precipitation_sum[0].toFixed(1) + ' mm' : '') + '.']);
+  else if (pmax >= 20) recs.push(['umbrella', 'Şemsiye yanında olsun', 'Yağış ihtimali %' + pmax + '.']);
+  else recs.push(['umbrella', 'Şemsiye gerekmez', 'Bugün yağış beklenmiyor.']);
+  if (d.uv_index_max[0] >= 3) recs.push(['sun', 'Güneşten koru', 'UV en çok ' + rd(d.uv_index_max[0]) + ' olacak. Öğle saatlerinde güneş kremi ve gözlük kullan.']);
+  else if (d.wind_gusts_10m_max[0] >= 40) recs.push(['wind', 'Rüzgara dikkat', 'Hamleler ' + rd(d.wind_gusts_10m_max[0]) + ' km/s’ye çıkabilir.']);
+  recs.push(['car', road.t, road.tip]);
+  const recPanel = '<div class="panel"><h3>Bugün için öneriler</h3>' + recs.map(r => '<div class="rec"><div class="rec-ic">' + ic(r[0], 18) + '</div><div><b>' + esc(r[1]) + '</b><span>' + esc(r[2]) + '</span></div></div>').join('') + '</div>';
+
+  /* saatlik bölüm iskeleti */
+  const dchips = '<button class="dchip' + (S.view === -1 ? ' on' : '') + '" data-v="-1">' + ic('clock', 15) + '<b>Şimdi</b>48 saat</button>' +
+    d.time.map((t, i) => '<button class="dchip' + (S.view === i ? ' on' : '') + '" data-v="' + i + '">' + wIcon(wm(d.weather_code[i])[1], 1, 22) + dayName(i, t).slice(0, 9) + '<b>' + tc(d.temperature_2m_max[i]) + '°</b></button>').join('');
+
+  /* 10 günlük */
+  const gmin = Math.min(...d.temperature_2m_min), gmax = Math.max(...d.temperature_2m_max), gs = Math.max(gmax - gmin, 1);
+  const col = t => 'hsl(' + Math.max(0, Math.min(220, 220 - (t + 10) * 4.4)) + ' 85% 60%)';
+  const rows = d.time.map((t, i) => {
+    const lo = d.temperature_2m_min[i], hi = d.temperature_2m_max[i], [desc, ty] = wm(d.weather_code[i]);
+    const left = (lo - gmin) / gs * 100, wid = Math.max((hi - lo) / gs * 100, 8), rp = d.precipitation_probability_max[i] || 0, mm = d.precipitation_sum[i] || 0;
+    const dt = pd(t);
+    return '<button class="day-row" data-d="' + i + '">' +
+      '<div class="d-name"><b>' + dayName(i, t) + '</b><small>' + dt.getDate() + ' ' + MON[dt.getMonth()] + '</small></div>' +
+      '<div>' + wIcon(ty, 1, 40) + '</div>' +
+      '<div class="d-desc">' + desc + (mm >= 0.1 ? '<small>' + mm.toFixed(1) + ' mm yağış</small>' : '') + '</div>' +
+      '<div class="d-rain">' + ic('drop', 13) + rp + '%<div class="trk"><i style="width:' + rp + '%"></i></div></div>' +
+      '<div class="d-temps"><span class="lo">' + tc(lo) + '°</span><div class="rng"><i style="left:' + left.toFixed(1) + '%;width:' + Math.min(wid, 100 - left).toFixed(1) + '%;background:linear-gradient(90deg,' + col(lo) + ',' + col(hi) + ')"></i></div><span class="hi">' + tc(hi) + '°</span></div>' +
+      '<div class="d-wind">' + ic('wind', 14) + rd(d.wind_speed_10m_max[i]) + '</div></button>';
+  }).join('');
+
+  const strip = [];
+  for (let k = 0; k < 24 && i0 + k < h.time.length; k++) {
+    const i = i0 + k, P = h.precipitation_probability[i] || 0;
+    strip.push('<div class="sh"><span>' + (k === 0 ? 'Şimdi' : hhmm(h.time[i])) + '</span>' + wIcon(wm(h.weather_code[i])[1], h.is_day[i], 34) + '<b>' + tc(h.temperature_2m[i]) + '°</b><small>' + (P >= 20 ? ic('drop', 10) + P + '%' : '') + '</small></div>');
+  }
+  $('content').innerHTML = hero +
+    '<div class="sec"><h2>' + ic('clock', 18) + 'Saatlik</h2><span class="sec-note">Sonraki 24 saat</span></div><div class="hourly-box"><div class="strip">' + strip.join('') + '</div></div>' +
+    '<div class="sec"><h2>' + ic('cal', 18) + '10 günlük tahmin</h2></div><div class="days">' + rows + '</div>' +
+    '<button class="more" id="moreBtn" aria-expanded="' + S.det + '" aria-controls="det"><span>' + (S.det ? 'Ayrıntıları gizle' : 'Ayrıntılar') + '</span>' + ic('down', 18) + '</button>' +
+    '<div class="det" id="det"' + (S.det ? '' : ' hidden') + '>' +
+    '<div class="sec"><h2>' + ic('gauge', 18) + 'Şu anki durum</h2></div>' + stats +
+    '<div class="two">' + sunPanel + recPanel + '</div>' +
+    '<div class="sec" id="hourlySec"><h2>' + ic('clock', 18) + 'Saatlik ayrıntılar</h2><div class="arrows"><button class="arrow-btn" id="hL" aria-label="Geri">' + ic('left', 16) + '</button><button class="arrow-btn" id="hR" aria-label="İleri">' + ic('right', 16) + '</button></div></div>' +
+    '<div class="dchips" id="dchips">' + dchips + '</div>' +
+    '<div class="hourly-box" id="hbox"></div>' +
+    '<div class="legend"><span>' + ic('drop', 13, 'style="color:var(--blue)"') + 'Yağış ihtimali</span><span>' + ic('arrow', 13) + 'Rüzgar km/s (ok, rüzgarın gittiği yönü gösterir)</span></div>' +
+    '</div>';
+
+  $('favBtn').onclick = toggleFav;
+  $('hL').onclick = () => $('hbox').scrollBy({left:-420, behavior:'smooth'});
+  $('hR').onclick = () => $('hbox').scrollBy({left:420, behavior:'smooth'});
+  $('dchips').querySelectorAll('.dchip').forEach(b => b.onclick = () => setView(+b.dataset.v));
+  $('content').querySelectorAll('.day-row').forEach(b => b.onclick = () => { setView(+b.dataset.d); setDet(true, true); $('hourlySec').scrollIntoView({behavior:'smooth', block:'start'}); });
+  $('moreBtn').onclick = () => setDet(!S.det);
+  renderHourly(true);
+  $('foot').innerHTML = 'Veriler Open-Meteo’dan alınır. Son güncelleme ' + new Date().toLocaleTimeString('tr-TR', {hour:'2-digit', minute:'2-digit'}) + '.';
+}
+
+function setDet(v, quiet){
+  S.det = v; $('det').hidden = !v; const b = $('moreBtn');
+  b.setAttribute('aria-expanded', v); b.querySelector('span').textContent = v ? 'Ayrıntıları gizle' : 'Ayrıntılar';
+  if (v) { renderHourly(true); if (!quiet) setTimeout(() => $('det').scrollIntoView({behavior:'smooth', block:'start'}), 60); }
+}
+function setView(v){
+  S.view = v;
+  document.querySelectorAll('.dchip').forEach(b => b.classList.toggle('on', +b.dataset.v === v));
+  document.querySelectorAll('.day-row').forEach(b => b.classList.toggle('on', +b.dataset.d === v));
+  renderHourly(true);
+}
+
+function renderHourly(resetScroll){
+  const w = S.w, h = w.hourly, d = w.daily, W = 66, H = 100;
+  let idxs = [];
+  if (S.view < 0) { for (let i = S.idx; i < Math.min(S.idx + 48, h.time.length); i++) idxs.push(i); }
+  else { for (let i = 0; i < h.time.length; i++) if (h.time[i].startsWith(d.time[S.view])) idxs.push(i); }
+  const n = idxs.length; if (!n) return;
+  const T = idxs.map(i => h.temperature_2m[i]);
+  const mn = Math.min(...T), mx = Math.max(...T), sp = Math.max(mx - mn, 3);
+  const Y = t => 26 + (1 - (t - mn) / sp) * (H - 26 - 14);
+  const pts = T.map((t, k) => [k * W + W / 2, Y(t)]);
+  let path = 'M' + pts[0][0] + ' ' + pts[0][1].toFixed(1);
+  for (let k = 1; k < n; k++) { const mx2 = (pts[k-1][0] + pts[k][0]) / 2; path += ' C' + mx2 + ' ' + pts[k-1][1].toFixed(1) + ' ' + mx2 + ' ' + pts[k][1].toFixed(1) + ' ' + pts[k][0] + ' ' + pts[k][1].toFixed(1); }
+  const area = path + ' L' + pts[n-1][0] + ' ' + H + ' L' + pts[0][0] + ' ' + H + 'Z';
+  const nowK = idxs.indexOf(S.idx);
+  let svg = '<svg class="chart" width="' + n * W + '" height="' + H + '" viewBox="0 0 ' + n * W + ' ' + H + '" style="grid-column:1/-1"><defs><linearGradient id="ag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--accent)" stop-opacity=".35"/><stop offset="1" stop-color="var(--accent)" stop-opacity="0"/></linearGradient></defs>' +
+    (nowK >= 0 ? '<rect x="' + nowK * W + '" y="0" width="' + W + '" height="' + H + '" rx="10" fill="var(--accent)" opacity=".1"/>' : '') +
+    '<path d="' + area + '" fill="url(#ag)"/><path d="' + path + '" fill="none" stroke="var(--accent2)" stroke-width="2.5" stroke-linecap="round"/>';
+  pts.forEach((p, k) => { svg += '<circle cx="' + p[0] + '" cy="' + p[1].toFixed(1) + '" r="3.5" fill="var(--s1)" stroke="var(--accent2)" stroke-width="2"/><text x="' + p[0] + '" y="' + (p[1] - 10).toFixed(1) + '" text-anchor="middle" font-family="Syne,sans-serif" font-size="13" font-weight="700" fill="var(--text)">' + tc(T[k]) + '°</text>'; });
+  svg += '</svg>';
+
+  const cells = {t:'', i:'', r:'', w:''};
+  idxs.forEach((i, k) => {
+    const time = h.time[i], past = S.view >= 0 && i < S.idx, isNow = i === S.idx;
+    const P = h.precipitation_probability[i] || 0, mm = h.precipitation[i] || 0, ty = wm(h.weather_code[i])[1];
+    const mid = time.endsWith('00:00') && k > 0;
+    const lbl = (S.view < 0 && k === 0) ? 'Şimdi' : mid ? '<em>' + DS[pd(time).getDay()] + '</em>' + hhmm(time) : hhmm(time);
+    const cls = past ? ' past' : '';
+    cells.t += '<div class="hc t' + (isNow ? ' now' : '') + cls + '">' + lbl + '</div>';
+    cells.i += '<div class="hc i' + cls + '" title="' + esc(wm(h.weather_code[i])[0]) + '">' + wIcon(ty, h.is_day[i], 36) + '</div>';
+    cells.r += '<div class="hc r' + cls + '">' + (P > 0 ? '<div class="rt"><div class="rb" style="height:' + Math.max(2, P / 100 * 20) + 'px"></div></div>' + P + '%' + (mm >= 0.1 ? '<span style="font-weight:400;font-size:10.5px">' + mm.toFixed(1) + ' mm</span>' : '') : '<span style="color:var(--muted);font-weight:400">–</span>') + '</div>';
+    cells.w += '<div class="hc w' + cls + '">' + rd(h.wind_speed_10m[i]) + ic('arrow', 12, 'style="transform:rotate(' + ((h.wind_direction_10m[i] + 180) % 360) + 'deg);color:var(--muted)"') + '</div>';
+  });
+  const box = $('hbox');
+  box.innerHTML = '<div class="hgrid" style="grid-template-columns:repeat(' + n + ',' + W + 'px)">' + cells.t + cells.i + svg + cells.r + cells.w + '</div>';
+  if (resetScroll) box.scrollLeft = (S.view === 0 && nowK > 1) ? (nowK - 1) * W : 0;
+}
+
+/* ============ BAŞLAT ============ */
+$('refreshBtn').onclick = () => { if (S.loc) load(S.loc); else useMyLocation(); };
+setInterval(() => { if (S.loc && !document.hidden) load(S.loc, true); }, 10 * 60 * 1000);
+(function init(){
+  renderChips();
+  const last = store.get('highly_hava_loc', null);
+  if (last && last.lat != null && last.lon != null) load(last);
+  else useMyLocation();
+})();
+</script>
+</body>
+</html>
